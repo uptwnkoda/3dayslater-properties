@@ -1,0 +1,77 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Brand Colors — dark + gold palette matching 3dayslaterroofing.com */
+  --color-brand-900: #0B0B0F;
+  --color-brand-800: #111116;
+  --color-brand-700: #17171D;
+  --color-brand-600: #1E1E25;
+  --color-brand-500: #2A2A33;
+
+  --color-gold-400: #E8C456;
+  --color-gold-500: #D4A843;
+  --color-gold-600: #B8912E;
+  --color-gold-700: #9A7824;
+
+  --color-surface: #141418;
+  --color-surface-hover: #1C1C22;
+  --color-border: #2A2A33;
+
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #A0A0AD;
+  --color-text-muted: #6B6B78;
+
+  /* Fonts */
+  --font-heading: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Spacing Scale */
+  --spacing-section: 5rem;
+  --spacing-section-lg: 7rem;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Base Styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-brand-900);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle grid pattern overlay */
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(rgba(255 255 255 / 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255 255 255 / 0.02) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Gold gradient for text */
+.text-gold-gradient {
+  background: linear-gradient(135deg, var(--color-gold-400), var(--color-gold-600));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Section divider */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-border), transparent);
+}

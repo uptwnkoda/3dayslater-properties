@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="6" fill="#0B0B0F"/>
+  <!-- Simplified house/roof mark -->
+  <path d="M16 4 L26 14 L23 14 L23 24 L19 24 L19 18 L13 18 L13 24 L9 24 L9 14 L6 14 Z" fill="#C9A84C" stroke="none"/>
+  <!-- Window detail -->
+  <rect x="14" y="10" width="4" height="4" rx="0.5" fill="#0B0B0F" opacity="0.8"/>
+  <line x1="16" y1="10" x2="16" y2="14" stroke="#C9A84C" stroke-width="0.5" opacity="0.6"/>
+  <line x1="14" y1="12" x2="18" y2="12" stroke="#C9A84C" stroke-width="0.5" opacity="0.6"/>
+</svg>

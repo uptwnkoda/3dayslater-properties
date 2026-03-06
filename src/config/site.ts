@@ -1,0 +1,57 @@
+export const siteConfig = {
+  name: '3 Days Later Properties, LLC',
+  shortName: '3 Days Later Properties',
+  phone: '(484) 709-1443',
+  phoneHref: 'tel:+14847091443',
+  email: 'info@3dayslaterproperties.com',
+  url: 'https://3dayslaterproperties.com',
+  address: {
+    street: '',
+    city: 'Allentown',
+    state: 'PA',
+    zip: '18101',
+  },
+  businessHours: {
+    weekdays: '8:00 AM – 6:00 PM',
+    saturday: '9:00 AM – 2:00 PM',
+    sunday: 'Closed',
+  },
+  serviceAreas: [
+    'Allentown',
+    'Bethlehem',
+    'Easton',
+    'Whitehall',
+    'Emmaus',
+    'Macungie',
+    'Catasauqua',
+    'Northampton',
+    'Slatington',
+    'Palmerton',
+    'Hellertown',
+    'Fountain Hill',
+    'Coopersburg',
+    'Quakertown',
+    'Nazareth',
+    'Bath',
+    'Bangor',
+    'Pen Argyl',
+    'Wind Gap',
+    'Lehigh Valley',
+    'Lehigh County',
+    'Northampton County',
+    'Bucks County',
+    'Berks County',
+    'Monroe County',
+    'Carbon County',
+  ],
+  social: {
+    facebook: '',
+    instagram: '',
+    google: '',
+  },
+  disclaimer:
+    'We are not a law firm. We are not affiliated with any government agency or your lender. We are private real estate investors. Any information provided does not constitute legal, tax, or financial advice. We encourage you to consult with a licensed attorney or financial advisor.',
+  gtmId: 'GTM-XXXXXXX', // Replace with actual GTM ID
+} as const
+
+export type SiteConfig = typeof siteConfig
