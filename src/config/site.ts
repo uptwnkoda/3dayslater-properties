@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: '3 Days Later Properties, LLC',
   shortName: '3 Days Later Properties',
-  phone: '(484) 709-1443',
-  phoneHref: 'tel:+14847091443',
+  phone: '(484) 646-2892',
+  phoneHref: 'tel:+14846462892',
   email: 'info@3dayslaterproperties.com',
   url: 'https://3dayslaterproperties.com',
   address: {
